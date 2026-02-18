@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> BookVista: your literature sanctuary!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link rel="stylesheet" href="front-page-demo.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@559&display=swap" rel="stylesheet">
+    <script defer src="search-btn.js"></script>
+</head>
+<body>
+    <header>
+        <input type="checkbox" name="" id="toggler">
+        <label for="toggler" class="fas fa-bars"></label>
+        <a href="#" class="logo fas fa-book"> BookVista </a>
+        <nav class="navbar">
+            <a href="#home"> Home </a>
+            <a href="#about"> About </a>
+            <a href="products.html"> Products </a>
+            <a href="#review"> Review </a>
+            <a href="#contact"> Contact </a>
+        </nav>
+
+        <div class="icons">
+            <a href="#" class="fas fa-search" onclick="toggleDropdown()"></a>
+            <div id="dropdownContent" class="dropdown-content">
+                <input type="text" placeholder="Search.." id="searchInput" onkeyup="filterFunction()">
+                <div class="dropdown-items" id="dropdownItems"></div>
+            </div>
+            <a href="recommended.html" class="fas fa-heart"></a>
+            <a href="checkout.html" class="fas fa-shopping-cart" id="cart-icon"></a>
+            <a href="login.html" class="fas fa-user" onclick="toggleSidebar()"></a>
+        </div>
+    </header>
+
+<!--Home Section-->
+    <section class="home" id="home">
+        <div class="content">
+            <h3> Discover your next best read! </h3>
+            <span> from Dark Romance to Non-Fiction. </span>
+            <p> Here at BookVista, you will never run out of stories to explore!</p>
+            <a href="#products" class="btn"> Shop Now!</a>
+        </div>
+    </section>
+
+        <!-- Video Testimonials Section -->
+        <section class="video-testimonials" id="video-testimonials">
+            <h1 class="heading"> BookVista: A place for literature enthusiasts!  </h1>
+            <div class="testimonial-container">
+                <div class="testimonial-item">
+                    <video src="videos/1.mp4" controls muted></video>
+                </div>
+                <div class="testimonial-item">
+                    <video src="videos/3.mp4" controls muted></video>
+                </div>
+                <div class="testimonial-item">
+                    <video src="videos/2.mp4" controls muted></video>
+                </div>            
+                <div class="testimonial-item">
+                    <video src="videos/7.mp4" controls muted></video>
+                </div>
+                <div class="testimonial-item">
+                    <video src="videos/6.mp4" controls muted></video>
+                </div>
+                <div class="testimonial-item">
+                    <video src="videos/4.mp4" controls muted></video>
+                </div>
+            </div>
+        </section>
+    
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const videos = document.querySelectorAll('.testimonial-item video');
+        
+                videos.forEach(video => {
+                    video.addEventListener('mouseenter', () => {
+                        video.play();
+                    });
+        
+                    video.addEventListener('mouseleave', () => {
+                        video.pause();
+                        video.currentTime = 0; // Optional: Reset video to the beginning
+                    });
+                });
+            });
+        </script>
+
+<!--Featured Books Section-->
+    <section class="featured-books">
+        <div class="featured-content">
+            <div class="featured-image">
+                <img src="images/book-0.jpg" alt="featured-books">
+            </div>
+            <div class="featured-text">
+                <h1>Featured Books Available!</h1>
+                <p> Read the classics that one should read once in their lifetime. </p>
+                <a href="featured.html" class="shop-now-button">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+<!--Best Featured Sellers Section-->
+    <section class="featured-best-sellers">
+        <h1> Featured Best Sellers</h1>
+        <div class="best-sellers-container">
+            <div class="best-seller-item">
+                <img src="images/featured/1.jpeg">
+                <h3>Pride and Prejudice</h3>
+                <p>by Jane Austen</p>
+                <p class="price"> ₹250</p>
+                <a href="featured-product1.html" class="buy-now">Buy Now</a>
+            </div>
+            <div class="best-seller-item">
+                <img src="images/featured/2.jpeg">
+                <h3>Little Women</h3>
+                <p>by Louisa M. Alcott</p>
+                <p class="price">₹230</p>
+                <a href="featured-product2.html" class="buy-now">Buy Now</a>
+            </div>
+            <div class="best-seller-item">
+                <img src="images/featured/3.jpeg">
+                <h3>How to Kill a Mockingbird</h3>
+                <p>by Harper Lee</p>
+                <p class="price">₹330</p>
+                <a href="featured-product3.html" class="buy-now">Buy Now</a>
+            </div>
+            <div class="best-seller-item">
+                <img src="images/featured/4.jpeg">
+                <h3>The Great Gatsby</h3>
+                <p>by Francis Scott Fitzgerald</p>
+                <p class="price">₹350</p>
+                <a href="featured-product4.html" class="buy-now">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+<!-- Indian Romance Novels Section-->
+    <section class="indian-novels">
+        <div class="indian-content">
+            <div class="indian-image">
+                <img src="images/indian/1.jpeg">
+            </div>
+            <div class="indian-text">
+                <h1>Explore the Romance Novels written by Indian Authors!</h1>
+                <p>Each book uniquely captures romance through Indian culture.</p>
+                <a href="indian.html" class="shop-now-button">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+<!--Indian Romance Novels Section-->
+    <section class="indian-best-sellers">
+        <h1> Indian Romance Best Sellers </h1>
+        <div class="best-sellers-container">
+            <div class="best-seller-item">
+                <img src="images/indian/1.jpeg">
+                <h3>Kismat Connection</h3>
+                <p>by Ananya Devarajan</p>
+                <p class="price">₹234</p>
+                <a href="indian-product1.html" class="buy-now">Buy Now</a>
+            </div>
+            <div class="best-seller-item">
+                <img src="images/indian/2.jpeg">
+                <h3>Love in Pink City </h3>
+                <p>by Gautami Shankar</p>
+                <p class="price">₹250</p>
+                <a href="indian-product2.html" class="buy-now">Buy Now</a>
+            </div>
+            <div class="best-seller-item">
+                <img src="images/indian/3.jpeg">
+                <h3>The Design of Us</h3>
+                <p>by Sajni Patel</p>
+                <p class="price">₹440</p>
+                <a href="indian-product3.html" class="buy-now">Buy Now</a>
+            </div>
+            <div class="best-seller-item">
+                <img src="images/indian/4.jpeg">
+                <h3>Partners in Crime</h3>
+                <p>by Alisha Rai</p>
+                <p class="price">₹428</p>
+                <a href="indian-product4.html" class="buy-now">Buy Now</a>
+            </div>
+        </div>
+    </section>
+
+<!--Products Section-->
+    <section class="product" id="products">
+        <div class="product-content">
+            <div class="product-image">
+                <img src="images/1.jpeg" alt="Products">
+            </div>
+            <div class="product-text">
+                <h1>Discover Our Book Collections for Every Reader!</h1>
+                <p> At BookVista, we believe every story has the power to inspire, educate, and transport you to new worlds. Whether you're diving into a thrilling mystery, exploring the depths of science fiction, uncovering historical treasures, or enriching your mind with self-help books, our diverse collection is curated for every kind of reader. <br><br> Browse through our extensive range of bestsellers, classics, and hidden gems below, each carefully selected to ignite your imagination and create unforgettable reading experiences. </p>
+                <a href="products.html" class="shop-now-button">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+<!-- Shop Popular Occasions Section-->
+    <section class="popular-occasions">
+        <h1>Shop Popular Categories</h1>
+        <div class="occasions-container">
+            <div class="occasion-item">
+                <img src="images/featured/2.jpeg">
+                <h3>Featured</h3>
+                <p>Find the novels trending online!</p>
+                <a href="featured.html">Shop Now</a>
+            </div>
+            <div class="occasion-item">
+                <img src="images/featured/1.jpeg">
+                <h3>Romance</h3>
+                <p>From slow-burn to whirlwind romance—find your next love story here!</p>
+                <a href="indian.html">Shop Now</a>
+            </div>
+            <div class="occasion-item">
+                <img src="images/hrt/5.jpeg">
+                <h3>Sad Ending</h3>
+                <p>Read the novels that one should read once in their lifetime.</p>
+                <a href="hrt.html">Shop Now</a>
+            </div>
+            <div class="occasion-item">
+                <img src="images/horror/11.jpeg">
+                <h3>Horror</h3>
+                <p>Experience bone-chilling horror novels that will leave you sleepless!</p>
+                <a href="horror.html">Shop Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!--review Section-->
+    <section class="review" id="review">
+        <div class="review-content">
+            <div class="review-image">
+                <img src="images/2.jpeg" alt="review">
+            </div>
+            <div class="review-text">
+                <h1>Discover What Our Customers Have to Say </h1>
+                <p> At BookVista, we take pride in bringing joy to our customers through the magic of books. Don't just take our word for it—explore the heartfelt experiences and glowing reviews from our valued readers. From thrilling mysteries to heartwarming romances, and every genre in between, our diverse collection has left a lasting impression. Discover why BookVista is the go-to destination for those who seek knowledge, adventure, and unforgettable stories in every book. </p>
+                <a href="#testimonials" class="view-now-button">View Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+<section id="testimonials">
+    <h1 class="heading" id="review">Testimonials</h1>
+    <div class="testimonials-container">
+        <div class="testimonial">
+            <img src="Testimonials/person-1.jpeg" alt="Person 1">
+            <p class="testimonial-author">- Risbabh Kapoor </p>
+            <p class="testimonial-text">"I stumbled upon BookVista while searching for the perfect birthday gift for my wife. I was pleasantly surprised by their vast collection of books across all genres. The customer service was exceptional; they helped me find a book she’d love and ensured it arrived right on time. BookVista made our special day even more memorable with their wonderful selection and seamless shopping experience."</p>
+        </div>
+        <div class="testimonial">
+            <img src="Testimonials/person-5.jpeg" alt="Person 1">
+            <p class="testimonial-author">- Priya Patel</p>
+            <p class="testimonial-text"> 
+                "As a book lover, I’m always on the lookout for reliable sources for high-quality books and unique collections. BookVista has never disappointed me with its diverse selection and seamless service. Whether it’s for a personal gift, a book club meeting, or a special occasion, their carefully curated collections always impress. Their professionalism and wide range of books have made BookVista my go-to bookstore."
+            </p>
+        </div>
+        <div class="testimonial">
+            <img src="Testimonials/person-4.jpeg" alt="Person 1">
+            <p class="testimonial-author">- Dhruv Sharma</p>
+            <p class="testimonial-text">
+                "I have been a loyal customer of BookVista for years, and they have never disappointed. From personal reading to gifts for friends and family, their books have always been exactly what I needed. Their website is user-friendly, making it easy to browse and find the perfect read. BookVista's commitment to quality and customer satisfaction is truly commendable."</p>
+        </div>
+        <div class="testimonial">
+            <img src="Testimonials/person-3.jpeg" alt="Person 1">
+            <p class="testimonial-author">- Neha Choudhary</p>
+            <p class="testimonial-text">
+                "I ordered books from BookVista for my best friend's birthday, and I couldn't have been happier with the outcome. The selection was not only thoughtfully curated but also featured beautiful editions that made perfect gifts. BookVista's attention to detail and prompt delivery made them stand out. I highly recommend BookVista to anyone looking to add a thoughtful touch to their special occasions."</p>
+        </div>
+        <div class="testimonial">
+            <img src="Testimonials/person-2.jpeg" alt="Person 1">
+            <p class="testimonial-author">- Amara Sharma</p>
+            <p class="testimonial-text">"BookVista came highly recommended, and they truly exceeded all expectations. I ordered books for the library I manage, and the selection was absolutely excellent. As a librarian, I deeply appreciate their diverse, high-quality collections. BookVista’s commitment to quality and their passion for books shines through in every order."</p>
+        </div>
+    </div>
+</section>
+
+<!--About Section-->
+    <section class="about" id="about">
+        <h1 class="about-heading"> About Us</h1>
+        <div class="row">
+            <div class="video-container">
+                <img src="about.gif" loop autoplay muted height="400px" weight="400px"></img>
+                <h3> BookVista brings happiness. </h3>
+            </div>
+
+            <div class="content"> 
+                <h3> Why BookVista? </h3>
+                <p> At BookVista, you get a vast selection of books and so much more. We believe in the power of reading to inspire, educate, and entertain. Whether you're searching for the perfect gift, expanding your personal library, or diving into a new adventure, our carefully curated collections are designed to bring joy to every reader.
+
+                With our easy online ordering and reliable delivery service, you can enjoy a wide range of books, delivered right to your doorstep. Experience the joy and knowledge that only BookVista can offer, and let us be your go-to destination for all things literary. </p>
+                <a href="about.html" class="btn"> Learn More </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section about">
+                <h2>BookVista</h2>
+                <p>Here at BookVista, you get a vast selection of books and so much more.
+                </p>
+            </div>
+            <div class="footer-section links">
+                <h2>Quick Links</h2>
+                <ul>
+                    <li><a href="front-page-demo.html#home">Home</a></li>
+                    <li><a href="front-page-demo.html#about">About</a></li>
+                    <li><a href="front-page-demo.html#products">Products</a></li>
+                    <li><a href="front-page-demo.html#review">Review</a></li>
+                    <li><a href="front-page-demo.html#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-section contact" id="contact">
+                <h2>Contact Us</h2>
+                <ul>
+                    <li><i class="fas fa-map-marker-alt"></i>  123 Civil Lines, Delhi</li>
+                    <li><i class="fas fa-phone-alt"></i> +91 9001928983</li>
+                    <li><i class="fas fa-envelope"></i> bookvista@gmail.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 BookVista. All rights reserved.</p>
+            <div class="socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,324 @@
+*{
+  font-family: "Raleway", serif;
+  font-optical-sizing: auto;
+  font-weight: 540;
+  font-style: normal;
+  box-sizing: border-box;
+  margin: 0; padding:0;
+  outline: none; border: none;
+  text-decoration: none;
+  transition: all .2s linear;
+  transition:width none;
+}
+
+:root{
+  --blue: #7ed1f5;
+  --dark-blue: #024fa8;
+  --black: #333;
+  --white: #fefbfb;
+  --shadow: #09296f78;
+  --border: .1rem solid rgba(0,0,0,.1);
+  --border-hover: .1rem solid rgba(75, 75, 75, 0.1);
+  --box-shadow: 0 .5rem 1rem rgba(0,0,0,.1);
+}
+
+html{
+  font-size: 62.5%;
+  overflow-x: hidden;
+  scroll-padding-top: 5rem;
+  scroll-behavior: smooth;
+}
+
+html::-webkit-scrollbar{
+  width:1rem;
+}
+
+html::-webkit-scrollbar-track{
+  background: transparent;
+}
+
+html::-webkit-scrollbar-thumb{
+  background: var(--black);
+}
+
+.btn{
+  margin-top: 1rem;
+  display: inline-block;
+  padding: .6rem 2rem;
+  border-radius: .5rem;
+  color: #fff;
+  background: var(--dark-blue);
+  font-size: 1.5rem;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.btn:hover{
+  background: var(--shadow);
+}
+
+.header .header1{
+  background:#fefbfb;
+  padding: 1.5rem 9%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header .header1 .logo{
+  font-size: 2.5rem;
+  font-weight: bolder;
+  color: var(--black);
+}
+
+.header .header1 .logo i{
+  color: var(--dark-blue);
+}
+
+.header .header1 .search-form{
+  width: 50rem;
+  height: 5rem;
+  border: var(--border);
+  overflow: hidden;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  border-radius: .5rem;
+}
+
+.header .header1 .search-form input{
+  font-size: 1.6rem;
+  padding: 0 1.2rem;
+  height: 100%;
+  width:100%;
+  align-items: center;
+  text-transform: none;
+  color: var(--black);
+}
+
+.header .header1 .search-form label{
+  font-size: 1.8rem;
+  padding-right: 1.5rem;
+  align-items: center;
+  color: var(--black);
+  cursor: pointer;
+}
+
+.header .header1 .search-form label:hover{
+  color: var(--dark-blue);
+}
+
+.header .header1 .icons div,
+.header .header1 .icons a{
+  font-size: 2.5rem;
+  margin-left: 1.5rem;
+  color: var(--black);
+  cursor: pointer;
+}
+
+.header .header1 .icons div:hover,
+.header .header1 .icons a:hover{
+  color: var(--dark-blue);
+}
+
+#search-btn{
+  display: none;
+}
+
+.header .header2{
+  background-color: var(--dark-blue);
+}
+
+.header .header2 .navbar{
+  text-align: center;
+}
+
+.header .header2 .navbar a{
+  color: var(--white);
+  display: inline-block;
+  padding: 1.2rem;
+  font-size: 1.7rem;
+}
+
+.header .header2 .navbar a:hover{
+  background: var(--shadow);
+}
+
+.header .header2 .active{
+  position:fixed;
+  top:0; left:0; right:0;
+  z-index: 1000;
+}
+
+body{
+  height:300rem;
+  background:url(images/1.jpg)  no-repeat center fixed;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/*Bottom Navbar*/
+.bottom-navbar{
+  text-align: center;
+  background: var(--dark-blue);
+  position: fixed;
+  bottom: 0; left: 0; right: 0;
+  z-index: 1000;
+  display: none;
+}
+
+.bottom-navbar a{
+  font-size: 2.5rem;
+  padding: 2rem;
+  color: var(--white);
+}
+
+.bottom-navbar a:hover{
+  background: var(--box-shadow);
+}
+
+/* Login Form */
+.login-form-container{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(245, 245, 245, 0.918);
+  position: fixed;
+  top: 0; right: -105%;
+  z-index: 10000;
+  height: 100%;
+  width: 100%;
+}
+
+.login-form-container.active{
+  right:0;
+}
+
+.login-form-container form{
+  background: aliceblue;
+  border: var(--border);
+  width: 40rem;
+  padding: 2rem;
+  box-shadow: var(--box-shadow);
+  border-radius: .5rem;
+  margin: 2rem;
+}
+
+.login-form-container form h3{
+  font-size: 2.5rem;
+  text-transform: uppercase;
+  color: var(--black);
+  text-align: center;
+}
+
+.login-form-container form span{
+  display: block;
+  font-size: 1.5rem;
+  padding-top: 1rem;
+}
+
+.login-form-container form .box{
+  width: 100%;
+  height: 100%;
+  margin: .7rem 0;
+  font-size: 1.6rem;
+  border: var(--border);
+  border-radius: .5rem;
+  padding: 1rem 1.2rem;
+  color: var(--black);
+  text-transform: none;
+}
+
+.login-form-container form .checkbox{
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  padding: 1rem 0;
+}
+
+.login-form-container form .checkbox label{
+  font-size: 1.5rem;
+  color: var(--dark-blue);
+  cursor: pointer;
+}
+
+.login-form-container form .btn{
+  text-align: center;
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+.login-form-container form p{
+  padding-top: .8rem;
+  color: var(--dark-blue);
+  font-size: 1.4rem;
+}
+
+.login-form-container form p a{
+  color: purple;
+  text-decoration: underline;
+}
+
+.login-form-container #close-login-btn{
+  position: absolute;
+  top: 1.5rem; right: 2.5rem;
+  font-size: 3rem;
+  color: var(--black);
+  cursor: pointer;
+}
+
+/* media queries*/
+@media (max-width:991px){
+  html{
+    font-size: 55%;
+  }
+
+  .header .header1{
+    padding: 2rem;
+  }
+}
+
+@media (max-width:768px){
+
+  html{
+    scroll-padding-top: 0;
+  }
+
+  body{
+    padding-bottom: 6rem;
+  }
+
+  .header .header2{
+    display:none;
+  }
+
+  .bottom-navbar{
+    display: block;
+  }
+
+  .header .header1{
+    box-shadow: var(--box-shadow);
+    position: relative;
+  }
+
+  .header .header1 .search-form{
+    position:absolute;
+    top:-115%; right:2rem;
+    width: 90%;
+    box-shadow: var(--box-shadow);
+  }
+
+  #search-btn{
+    display: inline-block;
+  }
+
+  .header .header1 .search-form.active{
+    top:115%;
+  }
+}
+
+@media (max-width:450px){
+  html{
+    font-size: 50%;
+  }
+}
