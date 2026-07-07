@@ -1,0 +1,155 @@
+/* ============================================================
+   responsive.css — desktop, laptop, tablet, mobile
+   Load this LAST so its media queries win.
+   ============================================================ */
+
+/* ---------- Laptop / small desktop ---------- */
+@media (max-width: 1200px) {
+  .book-grid,
+  .category-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 992px) {
+  html {
+    font-size: 58%;
+  }
+
+  :root {
+    --page-gutter: 5%;
+  }
+
+  .book-grid,
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .chat-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-recos {
+    position: static;
+    order: -1;
+  }
+
+  .reco-list {
+    flex-direction: row;
+    overflow-x: auto;
+    max-height: none;
+  }
+
+  .reco-item {
+    flex: 0 0 24rem;
+  }
+
+  .feature-band .band-inner,
+  .page-banner,
+  .product-detail {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .feature-band .band-text p,
+  .product-detail .product-info .description {
+    text-align: left;
+  }
+
+  .product-detail .product-actions {
+    justify-content: center;
+  }
+}
+
+/* ---------- Mobile: collapse navbar ---------- */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: inline-block;
+    order: -1;
+  }
+
+  .navbar {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background: var(--grey-200);
+    border-top: var(--border);
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+
+  .navbar.open {
+    max-height: 40rem;
+  }
+
+  .navbar a {
+    display: block;
+    width: 100%;
+    padding: 1.5rem;
+    border-bottom: var(--border);
+    font-size: 1.7rem;
+  }
+
+  .hero .content h1 {
+    font-size: 3.6rem;
+  }
+
+  .hero .content span {
+    font-size: 2.4rem;
+  }
+
+  .footer-content,
+  .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .socials {
+    margin-top: 1rem;
+  }
+
+  .search-panel {
+    position: fixed;
+    top: var(--header-height);
+    left: 1rem;
+    right: 1rem;
+    width: auto;
+    max-width: none;
+  }
+}
+
+/* ---------- Small mobile ---------- */
+@media (max-width: 560px) {
+  html {
+    font-size: 55%;
+  }
+
+  .book-grid,
+  .category-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.2rem;
+  }
+
+  .book-card {
+    padding: 0.8rem;
+  }
+
+  .chat-window {
+    height: 68vh;
+  }
+
+  .message {
+    max-width: 92%;
+  }
+}
+
+@media (max-width: 380px) {
+  .book-grid,
+  .category-grid {
+    grid-template-columns: 1fr;
+  }
+}

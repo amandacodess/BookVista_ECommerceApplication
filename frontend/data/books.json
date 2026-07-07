@@ -1,0 +1,482 @@
+[
+  {
+    "id": "pride-and-prejudice",
+    "legacyUrl": "featured-product1.html",
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "price": 250,
+    "category": "featured",
+    "image": "assets/images/featured/1.jpeg",
+    "description": "Pride and Prejudice follows the story of Elizabeth Bennet, an intelligent and independent young woman, as she navigates society's expectations and her evolving relationship with the aloof yet intriguing Mr. Darcy. Set in 19th-century England, the novel explores themes of love, social class, and personal growth."
+  },
+  {
+    "id": "little-women",
+    "legacyUrl": "featured-product2.html",
+    "title": "Little Women",
+    "author": "Louisa M. Alcott",
+    "price": 230,
+    "category": "featured",
+    "image": "assets/images/featured/2.jpeg",
+    "description": "Little Women tells the story of the March sisters—Meg, Jo, Beth, and Amy—growing up during the American Civil War. The novel follows their individual dreams, challenges, and relationships, focusing on themes of family, love, sacrifice, and the pursuit of personal happiness as they navigate life's ups and downs."
+  },
+  {
+    "id": "how-to-kill-a-mockingbird",
+    "legacyUrl": "featured-product3.html",
+    "title": "How to Kill a Mockingbird",
+    "author": "Harper Lee",
+    "price": 330,
+    "category": "featured",
+    "image": "assets/images/featured/3.jpeg",
+    "description": "To Kill a Mockingbird is set in the 1930s in the American South and follows Scout Finch, a young girl, as she witnesses her father, Atticus Finch, defend an innocent African American man accused of raping a white woman. The novel explores themes of racial injustice, moral growth, and the loss of innocence."
+  },
+  {
+    "id": "the-great-gatsby",
+    "legacyUrl": "featured-product4.html",
+    "title": "The Great Gatsby",
+    "author": "Francis Scott Fitzgerald",
+    "price": 350,
+    "category": "featured",
+    "image": "assets/images/featured/4.jpeg",
+    "description": "The Great Gatsby is set in the Roaring Twenties and follows Nick Carraway, a young man who moves to Long Island and becomes fascinated by his wealthy and mysterious neighbor, Jay Gatsby. Through Nick's eyes, the novel explores themes of love, wealth, class, and the American Dream, culminating in tragedy as Gatsby's pursuit of a lost love leads to his downfall."
+  },
+  {
+    "id": "moby-dick",
+    "legacyUrl": "featured-product5.html",
+    "title": "Moby Dick",
+    "author": "Aerman MelVille",
+    "price": 350,
+    "category": "featured",
+    "image": "assets/images/featured/5.jpeg",
+    "description": "Moby Dick follows Captain Ahab’s obsessive quest for revenge against Moby Dick, the great white whale that maimed him. Narrated by Ishmael, the novel explores themes of fate, obsession, and man’s struggle against nature, culminating in a dramatic and tragic confrontation at sea."
+  },
+  {
+    "id": "anne-of-green-gables",
+    "legacyUrl": "featured-product6.html",
+    "title": "Anne of Green Gables",
+    "author": "Lucy Maud Montgomery",
+    "price": 450,
+    "category": "featured",
+    "image": "assets/images/featured/6.jpeg",
+    "description": "Anne of Green Gables follows Anne Shirley, an imaginative and spirited orphan mistakenly sent to live with siblings Matthew and Marilla Cuthbert in Avonlea. As she navigates friendships, school, and misadventures, Anne transforms the lives of those around her, learning valuable lessons about love, family, and belonging."
+  },
+  {
+    "id": "metamorphosis",
+    "legacyUrl": "featured-product7.html",
+    "title": "Metamorphosis",
+    "author": "Franz Kafka",
+    "price": 190,
+    "category": "featured",
+    "image": "assets/images/featured/7.jpeg",
+    "description": "Metamorphosis follows Gregor Samsa, a traveling salesman who wakes up one morning to find himself transformed into a giant insect. As he struggles with isolation, rejection, and his family's growing resentment, the novel explores themes of alienation, identity, and the burdens of responsibility in an uncaring world."
+  },
+  {
+    "id": "franz-kafka-diaries",
+    "legacyUrl": "featured-product8.html",
+    "title": "Franz Kafka Diaries",
+    "author": "Franz Kafka",
+    "price": 250,
+    "category": "featured",
+    "image": "assets/images/featured/8.jpeg",
+    "description": "Franz Kafka’s Diaries offer a deep, personal insight into the mind of one of the 20th century’s most influential writers. Spanning from 1910 to 1923, they reveal his struggles with anxiety, self-doubt, illness, and relationships, along with reflections on literature, philosophy, and his creative process."
+  },
+  {
+    "id": "the-picture-of-dorian-grey",
+    "legacyUrl": "featured-product9.html",
+    "title": "The Picture of Dorian Grey",
+    "author": "Oscar Wilde",
+    "price": 650,
+    "category": "featured",
+    "image": "assets/images/featured/9.jpeg",
+    "description": "**The Picture of Dorian Gray** by Oscar Wilde follows Dorian, a young man who remains eternally youthful while his portrait ages and reflects his moral corruption. As he indulges in hedonism and vice, the novel explores themes of vanity, morality, and the consequences of unchecked desires."
+  },
+  {
+    "id": "sense-and-sensibility",
+    "legacyUrl": "featured-product10.html",
+    "title": "Sense and Sensibility",
+    "author": "Jane Austen",
+    "price": 150,
+    "category": "featured",
+    "image": "assets/images/featured/10.jpeg",
+    "description": "Sense and Sensibility by Jane Austen follows the Dashwood sisters, Elinor and Marianne, as they navigate love, heartbreak, and societal expectations. Elinor embodies reason and restraint, while Marianne follows passion and emotion. Through their contrasting approaches to life and romance, the novel explores themes of love, class, and personal growth."
+  },
+  {
+    "id": "great-expectations",
+    "legacyUrl": "featured-product11.html",
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "price": 590,
+    "category": "featured",
+    "image": "assets/images/featured/11.jpeg",
+    "description": "Great Expectations by Charles Dickens follows Pip, an orphan who dreams of rising above his humble beginnings. With the help of a secret benefactor, he pursues wealth and social status, only to learn that true worth lies in character and kindness. The novel explores themes of ambition, love, and redemption."
+  },
+  {
+    "id": "no-longer-human",
+    "legacyUrl": "featured-product12.html",
+    "title": "No Longer Human",
+    "author": "Osamu Dazai",
+    "price": 750,
+    "category": "featured",
+    "image": "assets/images/featured/12.jpeg",
+    "description": "No Longer Human by Osamu Dazai is a haunting semi-autobiographical novel that follows Ōba Yōzō, a man who feels alienated from society and struggles with depression, identity, and self-destruction. Through a series of confessional notebooks, the novel explores themes of isolation, existential despair, and the struggle to find meaning in life."
+  },
+  {
+    "id": "those-across-the-river",
+    "legacyUrl": "horror-product1.html",
+    "title": "Those Across the River",
+    "author": "Christopher Buehlman",
+    "price": 330,
+    "category": "horror",
+    "image": "assets/images/horror/1.jpeg",
+    "description": "Those Across the River by Christopher Buehlman is a horror novel about Frank and Eudora, who move to a small town with a dark secret. When an old ritual is disrupted, terrifying forces emerge, uncovering a brutal history tied to the haunted woods."
+  },
+  {
+    "id": "white-is-for-witching",
+    "legacyUrl": "horror-product2.html",
+    "title": "White is for Witching",
+    "author": "Helen Oyeyemi",
+    "price": 450,
+    "category": "horror",
+    "image": "assets/images/horror/2.jpeg",
+    "description": "White Is for Witching by Helen Oyeyemi is a gothic horror novel following Miranda, a troubled girl with a strange eating disorder, who lives in her family's haunted house in Dover. As supernatural forces tighten their grip, reality blurs, revealing eerie family secrets and ghostly presences."
+  },
+  {
+    "id": "house-of-leaves",
+    "legacyUrl": "horror-product3.html",
+    "title": "House of Leaves",
+    "author": "Mark Z. Danielewski",
+    "price": 440,
+    "category": "horror",
+    "image": "assets/images/horror/3.jpeg",
+    "description": "House of Leaves by Mark Z. Danielewski is a complex horror novel that blends multiple narratives. It follows a young man, Johnny Truant, who discovers a manuscript analyzing a documentary about a house that is impossibly larger on the inside. As Johnny delves deeper, reality unravels in terrifying ways."
+  },
+  {
+    "id": "the-house-across-the-lake",
+    "legacyUrl": "horror-product4.html",
+    "title": "The House Across the Lake",
+    "author": "Riley Sager",
+    "price": 328,
+    "category": "horror",
+    "image": "assets/images/horror/4.jpeg",
+    "description": "The House Across the Lake by Riley Sager is a psychological thriller about Casey Fletcher, a widowed actress who retreats to her family’s lake house. She spies on her glamorous neighbors across the lake, but when one of them disappears, she uncovers shocking secrets and dangerous truths."
+  },
+  {
+    "id": "the-exorcist",
+    "legacyUrl": "horror-product5.html",
+    "title": "The Exorcist",
+    "author": "William Peter Blatty",
+    "price": 450,
+    "category": "horror",
+    "image": "assets/images/horror/5.jpeg",
+    "description": "The Exorcist by William Peter Blatty is a classic horror novel about the possession of a young girl, Regan MacNeil, and her mother’s desperate attempt to save her. As terrifying events unfold, two priests battle a powerful demonic entity in a chilling fight between good and evil."
+  },
+  {
+    "id": "the-satanic-bible",
+    "legacyUrl": "horror-product6.html",
+    "title": "The Satanic Bible",
+    "author": "Anton Szandor LaVey",
+    "price": 350,
+    "category": "horror",
+    "image": "assets/images/horror/6.jpeg",
+    "description": "The Satanic Bible by Anton LaVey is a philosophical work that outlines the principles of LaVeyan Satanism. It rejects traditional religious doctrines, promotes individualism, self-indulgence, and personal power, and includes rituals, commandments, and beliefs centered on earthly desires rather than spiritual salvation."
+  },
+  {
+    "id": "the-hunger",
+    "legacyUrl": "horror-product7.html",
+    "title": "The Hunger",
+    "author": "Alma Katsu",
+    "price": 290,
+    "category": "horror",
+    "image": "assets/images/horror/7.jpeg",
+    "description": "The Hunger by Alma Katsu is a historical horror novel based on the infamous Donner Party tragedy. As a group of pioneers journeys westward, they face starvation, paranoia, and a sinister supernatural presence. Mistrust grows, and they realize something evil is stalking them in the wilderness."
+  },
+  {
+    "id": "bird-box",
+    "legacyUrl": "horror-product8.html",
+    "title": "Bird Box",
+    "author": "Josh Malerman",
+    "price": 250,
+    "category": "horror",
+    "image": "assets/images/horror/8.jpeg",
+    "description": "Bird Box by Josh Malerman is a psychological horror novel set in a post-apocalyptic world where unseen creatures drive people to madness and suicide upon sight. Malorie and her two children must navigate a dangerous river blindfolded, relying only on sound to survive the horrors around them."
+  },
+  {
+    "id": "the-only-good-indians",
+    "legacyUrl": "horror-product9.html",
+    "title": "The Only Good Indians",
+    "author": "Stephen Graham Jones",
+    "price": 250,
+    "category": "horror",
+    "image": "assets/images/horror/9.jpeg",
+    "description": "The Only Good Indians by Stephen Graham Jones is a horror novel following four Native American men who are haunted by a vengeful entity after violating tribal hunting traditions. As the supernatural force seeks revenge, they must confront their past and the consequences of their actions."
+  },
+  {
+    "id": "coraline",
+    "legacyUrl": "horror-product10.html",
+    "title": "Coraline",
+    "author": "Neil Gaiman",
+    "price": 750,
+    "category": "horror",
+    "image": "assets/images/horror/10.jpeg",
+    "description": "Coraline by Neil Gaiman is a dark fantasy novel about a girl who discovers a secret door in her new home, leading to a parallel world that seems better than her own. However, the Other Mother’s sinister intentions soon surface, and Coraline must fight to escape and save her real family."
+  },
+  {
+    "id": "the-haunting-of-hill-house",
+    "legacyUrl": "horror-product11.html",
+    "title": "The Haunting of Hill House",
+    "author": "Shirley Jackson",
+    "price": 290,
+    "category": "horror",
+    "image": "assets/images/horror/11.jpeg",
+    "description": "The Haunting of Hill House by Shirley Jackson is a classic gothic horror novel about four people investigating the paranormal at Hill House. As strange occurrences unfold, the house's sinister presence affects their minds, especially Eleanor, whose fragile psyche becomes entwined with the haunting forces."
+  },
+  {
+    "id": "the-shining",
+    "legacyUrl": "horror-product12.html",
+    "title": "The Shining",
+    "author": "Stephen King",
+    "price": 450,
+    "category": "horror",
+    "image": "assets/images/horror/12.jpeg",
+    "description": "The Shining by Stephen King is a psychological horror novel about Jack Torrance, a struggling writer who takes a winter caretaker job at the isolated Overlook Hotel with his wife and son, Danny. As supernatural forces and Jack’s own demons take hold, the family faces a terrifying descent into madness."
+  },
+  {
+    "id": "before-the-coffee-gets-cold",
+    "legacyUrl": "hrt-product1.html",
+    "title": "Before the Coffee Gets Cold",
+    "author": "Toshikazu Kawaguchi",
+    "price": 330,
+    "category": "hrt",
+    "image": "assets/images/hrt/1.jpeg",
+    "description": "Before the Coffee Gets Cold tells the stories of four people who time travel in a Tokyo café under strict rules. Though they cannot change the past, they gain closure, understanding, and emotional healing."
+  },
+  {
+    "id": "i-wish-you-all-the-best",
+    "legacyUrl": "hrt-product2.html",
+    "title": "I Wish You All the Best",
+    "author": "Mason Deaver",
+    "price": 450,
+    "category": "hrt",
+    "image": "assets/images/hrt/2.jpeg",
+    "description": "I Wish You All the Best by Mason Deaver follows Ben, a nonbinary teen who is kicked out after coming out to their parents. Taken in by their estranged sister, Ben struggles with anxiety, friendships, and self-acceptance while keeping a low profile at school. The novel beautifully explores themes of acceptance, self-discovery, and the power of found family."
+  },
+  {
+    "id": "they-both-die-at-the-end",
+    "legacyUrl": "hrt-product3.html",
+    "title": "They Both Die at the End",
+    "author": "Adam Silvera",
+    "price": 440,
+    "category": "hrt",
+    "image": "assets/images/hrt/3.jpeg",
+    "description": "They Both Die at the End by Adam Silvera is a heartbreaking yet hopeful story set in a world where people receive a call on their last day of life. Teenagers Mateo and Rufus, complete strangers, meet through an app called Last Friend and decide to spend their final hours together."
+  },
+  {
+    "id": "one-for-my-enemy",
+    "legacyUrl": "hrt-product4.html",
+    "title": "One For My Enemy",
+    "author": "Olivie Blake",
+    "price": 328,
+    "category": "hrt",
+    "image": "assets/images/hrt/4.jpeg",
+    "description": "One for My Enemy by Olivie Blake is a modern fantasy retelling of Romeo and Juliet, following two rival magical crime families in New York—the Fedorov crime syndicate and the Antonova witches. As the heirs, Lev Fedorov and Rosalind Antonova, navigate their families’ bitter war, their fates intertwine in a dangerous game of power, loyalty, and forbidden love."
+  },
+  {
+    "id": "the-fault-in-our-stars",
+    "legacyUrl": "hrt-product5.html",
+    "title": "The Fault in our Stars",
+    "author": "John Green",
+    "price": 450,
+    "category": "hrt",
+    "image": "assets/images/hrt/5.jpeg",
+    "description": "*The Fault in Our Stars* by John Green follows Hazel Grace Lancaster, a 16-year-old with thyroid cancer, and Augustus Waters, a charismatic boy in remission.The novel explores themes of love, loss, and the meaning of life, reminding readers that even in limited time, love and joy can leave a lasting impact."
+  },
+  {
+    "id": "a-little-life",
+    "legacyUrl": "hrt-product6.html",
+    "title": "A Little Life",
+    "author": "Hanya Yanagihara",
+    "price": 350,
+    "category": "hrt",
+    "image": "assets/images/hrt/6.jpeg",
+    "description": "A Little Life by Hanya Yanagihara follows four college friends—Jude, Willem, JB, and Malcolm—navigating adulthood in New York. The novel explores themes of trauma, love, friendship, and resilience, offering an emotionally devastating yet profound look at human suffering and the power of unconditional care."
+  },
+  {
+    "id": "my-policeman",
+    "legacyUrl": "hrt-product7.html",
+    "title": "My Policeman",
+    "author": "Bethan Roberts",
+    "price": 290,
+    "category": "hrt",
+    "image": "assets/images/hrt/7.jpeg",
+    "description": "My Policeman by Bethan Roberts is a tragic love story set in 1950s Brighton, following a love triangle between Marion, Tom, and Patrick. In a time when same-sex relationships are illegal, their love remains hidden, leading to heartbreak and betrayal. Told from both Marion’s and Patrick’s perspectives, the novel explores themes of love, repression, societal norms, and the consequences of choices made in a world that refuses to accept true love."
+  },
+  {
+    "id": "call-me-by-your-name",
+    "legacyUrl": "hrt-product8.html",
+    "title": "Call Me by Your Name",
+    "author": "Andre Aciman",
+    "price": 450,
+    "category": "hrt",
+    "image": "assets/images/hrt/8.jpeg",
+    "description": "Call Me by Your Name by André Aciman is a coming-of-age love story set in 1980s Italy. Seventeen-year-old Elio Perlman falls for Oliver, a charming American graduate student spending the summer at his family’s villa. The novel explores themes of first love, passion, identity, and the bittersweet nature of memory and longing."
+  },
+  {
+    "id": "the-notebook",
+    "legacyUrl": "hrt-product9.html",
+    "title": "The Notebook",
+    "author": "Nicholas Sparks",
+    "price": 250,
+    "category": "hrt",
+    "image": "assets/images/hrt/9.jpeg",
+    "description": "The Notebook by Nicholas Sparks is a timeless romance about Noah and Allie, two young lovers from different social backgrounds in 1940s North Carolina. Despite their deep love, they are separated by class differences and family pressure. The novel explores themes of true love, fate, memory, and devotion, showing that love can endure even life’s greatest challenges."
+  },
+  {
+    "id": "the-song-of-achilles",
+    "legacyUrl": "hrt-product10.html",
+    "title": "The Song of Achilles",
+    "author": "Madeline Miller",
+    "price": 750,
+    "category": "hrt",
+    "image": "assets/images/hrt/10.jpeg",
+    "description": "*The Song of Achilles* by Madeline Miller is a retelling of the Greek myth of Achilles through the eyes of Patroclus.Blending mythology, romance, and tragedy, the novel explores themes of love, destiny, honor, and loss, offering a deeply emotional reimagining of one of history’s most legendary relationships."
+  },
+  {
+    "id": "a-man-called-ove",
+    "legacyUrl": "hrt-product11.html",
+    "title": "A Man Called Ove",
+    "author": "Fredrik Backman",
+    "price": 290,
+    "category": "hrt",
+    "image": "assets/images/hrt/11.jpeg",
+    "description": "A Man Called Ove by Fredrik Backman follows Ove, a grumpy yet lonely widower who strictly follows rules and dislikes change. Through humor and heartfelt moments, the novel explores themes of love, grief, second chances, and the impact of human connection, showing that even the most stubborn hearts can find healing and companionship."
+  },
+  {
+    "id": "all-the-light-we-cannot-see",
+    "legacyUrl": "hrt-product12.html",
+    "title": "All the Light We Cannot See",
+    "author": "Anthony Doerr",
+    "price": 450,
+    "category": "hrt",
+    "image": "assets/images/hrt/12.jpeg",
+    "description": "All the Light We Cannot See by Anthony Doerr is a historical novel set during World War II, following the lives of Marie-Laure, a blind French girl, and Werner, a German soldier.The novel beautifully weaves their stories, exploring themes of fate, resilience, morality, and the unseen forces—both literal and metaphorical—that shape our lives."
+  },
+  {
+    "id": "kismat-connection",
+    "legacyUrl": "indian-product1.html",
+    "title": "Kismat Connection",
+    "author": "Ananya Devarajan",
+    "price": 234,
+    "category": "indian",
+    "image": "assets/images/indian/1.jpeg",
+    "description": "Kismat Connection is a young adult romance novel by Ananya Devarajan, published on June 13, 2023. The story follows Madhuri Iyer, a high school senior determined to defy her mother's astrological predictions of a doomed year. To prove that she can chart her own destiny, Madhuri convinces her best friend, Arjun Mehta, to enter a fake relationship with her. Unbeknownst to her, Arjun has harbored feelings for her for years. As their experiment unfolds, Madhuri must confront her beliefs about fate and decide if taking control of her future is worth risking their friendship—and her own heart."
+  },
+  {
+    "id": "love-in-pink-city",
+    "legacyUrl": "indian-product2.html",
+    "title": "Love in Pink City",
+    "author": "Gautami Shankar",
+    "price": 250,
+    "category": "indian",
+    "image": "assets/images/indian/2.jpeg",
+    "description": "Love in Pink City by Gautami Shankar follows Stella Lawrence, a New York businesswoman who travels to Jaipur for a project with the royal family. There, she meets Prince Raghav Singh, and as they work together amidst political intrigue, love blooms unexpectedly. The novel explores love, betrayal, and self-discovery."
+  },
+  {
+    "id": "the-design-of-us",
+    "legacyUrl": "indian-product3.html",
+    "title": "The Design of Us",
+    "author": "Sajni Patel",
+    "price": 440,
+    "category": "indian",
+    "image": "assets/images/indian/3.jpeg",
+    "description": "The Design of Us by Sajni Patel follows Bhanu and Sunny, coworkers who pretend to date during a destination wedding. As they navigate the fake relationship, they confront personal issues and unexpected emotions. The novel explores love, personal growth, and the complexities of real relationships through humor and heartfelt moments."
+  },
+  {
+    "id": "partners-in-crime",
+    "legacyUrl": "indian-product4.html",
+    "title": "Partners in Crime",
+    "author": "Alisha Rai",
+    "price": 428,
+    "category": "indian",
+    "image": "assets/images/indian/4.jpeg",
+    "description": "Partners in Crimen by Alisha Rai follows Mira Patel, an accountant seeking a quiet life, who gets caught up in a thrilling adventure with Naveen Desai, a man from her past. Together, they evade jewel thieves and unravel a family mystery, discovering unexpected love amid danger and excitement."
+  },
+  {
+    "id": "half-girlfriend",
+    "legacyUrl": "indian-product5.html",
+    "title": "Half Girlfriend",
+    "author": "Chetan Bhagat",
+    "price": 250,
+    "category": "indian",
+    "image": "assets/images/indian/5.jpeg",
+    "description": "Half Girlfriend by Chetan Bhagat follows Madhav, a small-town boy, who falls for Riya, an elite Delhi girl. She agrees to be his \"half-girlfriend,\" but they drift apart. Years later, fate reunites them, leading to a journey of love, loss, and self-discovery."
+  },
+  {
+    "id": "a-half-baked-love-story",
+    "legacyUrl": "indian-product6.html",
+    "title": "A Half-baked Love Story",
+    "author": "Anurag Garg & Gunjan Narang",
+    "price": 350,
+    "category": "indian",
+    "image": "assets/images/indian/6.jpeg",
+    "description": "A Half-Baked Love Story is a contemporary romance novel about Aryan, a carefree, fun-loving guy, who falls for Anaya, a simple and sweet girl. Their love story is filled with youthful charm, misunderstandings, and emotional ups and downs, capturing the essence of first love and heartbreak."
+  },
+  {
+    "id": "a-holly-jolly-diwali",
+    "legacyUrl": "indian-product7.html",
+    "title": "A Holly Jolly Diwali",
+    "author": "Sonya Lalli",
+    "price": 290,
+    "category": "indian",
+    "image": "assets/images/indian/7.jpeg",
+    "description": "Holly Jolly Diwali is a heartwarming romance novel about Niki Randhawa, a risk-averse data analyst who impulsively takes a trip to India for Diwali. There, she meets Sameer, a free-spirited musician, leading to a whirlwind romance filled with love, self-discovery, and cultural celebration. 🎇💕"
+  },
+  {
+    "id": "a-kiss-in-kashmir",
+    "legacyUrl": "indian-product8.html",
+    "title": "A Kiss in Kashmir",
+    "author": "Monica Saigal",
+    "price": 450,
+    "category": "indian",
+    "image": "assets/images/indian/8.jpeg",
+    "description": "The story follows Sharmila, a painter in her later years who has given up on love after a painful loss, and George, a professor of Indian art history. Set against the backdrop of Kashmir's stunning landscapes, the novel explores themes of love, loss, and second chances as Sharmila and George form a connection and navigate the challenges that arise."
+  },
+  {
+    "id": "of-curses-and-kisses",
+    "legacyUrl": "indian-product9.html",
+    "title": "Of Curses and Kisses",
+    "author": "Sandhya Menon",
+    "price": 350,
+    "category": "indian",
+    "image": "assets/images/indian/9.jpeg",
+    "description": "Of Curses and Kisses by Sandhya Menon is a modern retelling of Beauty and the Beast set in an elite boarding school. Princess Jaya Rao seeks revenge on Grey Emerson, her family’s rival, but as they grow closer, she questions her plans and her heart."
+  },
+  {
+    "id": "the-reason-is-you",
+    "legacyUrl": "indian-product10.html",
+    "title": "The Reason is You",
+    "author": "Nikita Singh",
+    "price": 350,
+    "category": "indian",
+    "image": "assets/images/indian/10.jpeg",
+    "description": "The Reason Is You by Nikita Singh follows Siddhant and Akriti, medical residents in Delhi who form a deep connection. After Akriti suffers a devastating loss, she leans on Siddhant for support, but her ensuing depression strains their relationship. As Siddhant struggles to help Akriti, his life becomes more complicated when his ex-girlfriend, Maahi, re-enters his life."
+  },
+  {
+    "id": "i-too-had-a-love-story",
+    "legacyUrl": "indian-product11.html",
+    "title": "I Too Had a Love Story",
+    "author": "Ravinder Singh",
+    "price": 490,
+    "category": "indian",
+    "image": "assets/images/indian/11.jpeg",
+    "description": "I Too Had a Love Story by Ravinder Singh is a heartfelt romantic novel based on the author's real-life experiences. It follows Ravin and Khushi, who meet through a matrimonial site and fall deeply in love. However, their beautiful love story takes a tragic turn, leaving a lasting impact on Ravin’s life."
+  },
+  {
+    "id": "2-states",
+    "legacyUrl": "indian-product12.html",
+    "title": "2 States",
+    "author": "Chetan Bhagat",
+    "price": 250,
+    "category": "indian",
+    "image": "assets/images/indian/12.jpeg",
+    "description": "2 States by Chetan Bhagat is a romantic novel based on the author's own life. It follows Krish, a Punjabi boy, and Ananya, a Tamilian girl, who fall in love while studying at IIM Ahmedabad. Their struggle to convince their culturally different families forms the heart of this witty and emotional love story."
+  }
+]

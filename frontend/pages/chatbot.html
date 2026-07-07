@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assistant — BookVista</title>
+  <meta name="description" content="Chat with the BookVista Assistant for personalised book recommendations.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/books.css">
+  <link rel="stylesheet" href="../assets/css/chatbot.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body class="has-header">
+  <div data-include="navbar"></div>
+
+  <main class="page chatbot-page">
+    <div class="section-head">
+      <h1>BookVista Assistant</h1>
+      <p>Tell me your mood, favourite genre or a budget — I'll suggest your next read.</p>
+    </div>
+
+    <div class="chat-layout">
+      <!-- Conversation -->
+      <div class="chat-window" aria-label="BookVista Assistant conversation">
+        <div class="chat-header">
+          <div class="avatar"><i class="fas fa-robot"></i></div>
+          <div class="meta">
+            <h2>BookVista Assistant</h2>
+            <span class="status">Online</span>
+          </div>
+        </div>
+
+        <div class="chat-messages" id="chat-messages" aria-live="polite" aria-label="Conversation"></div>
+
+        <div class="chat-loading" id="chat-loading">
+          <span class="spinner"></span> Assistant is thinking…
+        </div>
+
+        <div class="chat-suggestions">
+          <div class="chips" id="chat-suggestions"></div>
+        </div>
+
+        <div class="chat-input">
+          <textarea id="chat-input" rows="1" placeholder="Ask for a book recommendation…" aria-label="Type your message"></textarea>
+          <button class="chat-send" id="chat-send" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
+        </div>
+      </div>
+
+      <!-- Recommended books panel -->
+      <aside class="chat-recos" aria-label="Recommended books">
+        <h3>Recommended Books</h3>
+        <p class="subtitle" id="reco-subtitle">Popular right now</p>
+        <div class="reco-list" id="reco-list"></div>
+      </aside>
+    </div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="../assets/js/utils.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/navbar.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/wishlist.js"></script>
+  <script src="../assets/js/book-card.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/carousel.js"></script>
+  <script src="../assets/js/chatbot-ui.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

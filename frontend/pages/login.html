@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login — BookVista</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/components.css">
+  <link rel="stylesheet" href="../assets/css/responsive.css">
+</head>
+<body class="has-header">
+  <div data-include="navbar"></div>
+
+  <main class="page" style="min-height:80vh;display:flex;align-items:center;padding:calc(var(--header-height) + 2rem) var(--page-gutter) 4rem;">
+    <div class="auth-card" style="width:100%;">
+      <h1>Login</h1>
+      <form id="login-form">
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="Username" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" name="password" placeholder="Password" required>
+        </div>
+        <button type="submit" class="btn btn--block">Login</button>
+      </form>
+      <p class="form-error" id="auth-error" style="display:none;"></p>
+      <p class="form-note">Don't have an account? <a href="register.html">Register here</a></p>
+    </div>
+  </main>
+
+  <div data-include="footer"></div>
+
+  <script src="../assets/js/utils.js"></script>
+  <script src="../assets/js/data.js"></script>
+  <script src="../assets/js/components.js"></script>
+  <script src="../assets/js/navbar.js"></script>
+  <script src="../assets/js/search.js"></script>
+  <script src="../assets/js/wishlist.js"></script>
+  <script src="../assets/js/book-card.js"></script>
+  <script src="../assets/js/cart.js"></script>
+  <script src="../assets/js/carousel.js"></script>
+  <script src="../assets/js/auth.js"></script>
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

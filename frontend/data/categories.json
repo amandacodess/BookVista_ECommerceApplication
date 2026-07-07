@@ -1,0 +1,34 @@
+[
+  {
+    "id": "featured",
+    "name": "Featured Best Sellers",
+    "tagline": "Read the classics that one should read once in their lifetime.",
+    "description": "Explore our curated collection of top-selling books that are captivating readers everywhere. From thrilling fiction to insightful non-fiction, these bestsellers are a must-read for book lovers looking for their next great story.",
+    "hero": "assets/images/featured/1.jpeg",
+    "count": 12
+  },
+  {
+    "id": "indian",
+    "name": "Indian Romance Best Sellers",
+    "tagline": "Each book uniquely captures romance through Indian culture.",
+    "description": "From slow-burn to whirlwind romance, explore love stories written by Indian authors that beautifully weave romance through the colours of Indian culture.",
+    "hero": "assets/images/indian/1.jpeg",
+    "count": 12
+  },
+  {
+    "id": "hrt",
+    "name": "Sad-Ending Best Sellers",
+    "tagline": "Read the novels that one should read once in their lifetime.",
+    "description": "Emotional, heart-wrenching stories that stay with you long after the final page. Read the tear-jerking novels that everyone should experience at least once.",
+    "hero": "assets/images/hrt/1.jpeg",
+    "count": 12
+  },
+  {
+    "id": "horror",
+    "name": "Horror Best Sellers",
+    "tagline": "Experience bone-chilling horror novels that will leave you sleepless!",
+    "description": "Experience bone-chilling horror novels that will leave you sleepless. From haunted houses to unspeakable rituals, these page-turners are not for the faint of heart.",
+    "hero": "assets/images/horror/1.jpeg",
+    "count": 12
+  }
+]

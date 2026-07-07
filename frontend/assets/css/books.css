@@ -1,0 +1,159 @@
+/* ============================================================
+   books.css — category pages, product detail, page banners,
+   wishlist page, section headers
+   ============================================================ */
+
+/* ---------- Page banner (category / product hero) ---------- */
+.page-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  flex-wrap: wrap;
+  padding: calc(var(--header-height) + 2rem) var(--page-gutter) 3rem;
+  background: var(--off-white);
+}
+
+.page-banner img {
+  width: 100%;
+  max-width: 32rem;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--box-shadow);
+}
+
+.page-banner .banner-text {
+  flex: 1 1 40rem;
+  max-width: 60rem;
+}
+
+.page-banner h1 {
+  font-size: 3.4rem;
+  margin-bottom: 1rem;
+}
+
+.page-banner p {
+  font-size: 1.7rem;
+  color: var(--grey-600);
+}
+
+/* ---------- Section header ---------- */
+.section-head {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.section-head h2 {
+  font-size: 3rem;
+}
+
+.section-head p {
+  font-size: 1.6rem;
+  color: var(--grey-500);
+  margin-top: 0.5rem;
+}
+
+/* ---------- Category filter bar ---------- */
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2.5rem;
+}
+
+/* ---------- Product detail ---------- */
+.product-detail {
+  display: flex;
+  gap: 4rem;
+  flex-wrap: wrap;
+  max-width: 110rem;
+  margin: 0 auto;
+  padding: calc(var(--header-height) + 2rem) var(--page-gutter) 3rem;
+}
+
+.product-detail .product-media {
+  flex: 1 1 32rem;
+  position: relative;
+  max-width: 40rem;
+}
+
+.product-detail .product-media img {
+  width: 100%;
+  border-radius: var(--radius);
+  box-shadow: var(--box-shadow);
+}
+
+.product-detail .product-info {
+  flex: 1 1 40rem;
+}
+
+.product-detail .product-info .eyebrow {
+  font-size: 1.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1rem;
+  color: var(--brown);
+  margin-bottom: 0.6rem;
+}
+
+.product-detail .product-info h1 {
+  font-size: 3.2rem;
+  margin-bottom: 0.6rem;
+}
+
+.product-detail .product-info .author {
+  font-size: 1.7rem;
+  color: var(--grey-500);
+  margin-bottom: 1.2rem;
+}
+
+.product-detail .product-info .price {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: var(--brown);
+  margin-bottom: 1.6rem;
+}
+
+.product-detail .product-info .description {
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: var(--charcoal);
+  margin-bottom: 2rem;
+  text-align: justify;
+}
+
+.product-detail .product-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+/* ---------- Recommendations ---------- */
+.recommended-section {
+  padding: 3rem var(--page-gutter) 5rem;
+}
+
+/* ---------- Wishlist page ---------- */
+.wishlist-page {
+  padding: calc(var(--header-height) + 2rem) var(--page-gutter) 5rem;
+}
+
+/* ---------- Products landing hero ---------- */
+.collection-intro {
+  padding: calc(var(--header-height) + 2rem) var(--page-gutter) 2rem;
+  text-align: center;
+}
+
+.collection-intro h1 {
+  font-size: 3.4rem;
+  margin-bottom: 1rem;
+}
+
+.collection-intro p {
+  max-width: 70rem;
+  margin: 0 auto;
+  font-size: 1.6rem;
+  color: var(--grey-600);
+}

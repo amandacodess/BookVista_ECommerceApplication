@@ -1,0 +1,15 @@
+<!-- Book card component (reference markup).
+     Rendered at runtime by BV.cards.book() in assets/js/book-card.js.
+     Kept here as the canonical structure for the component. -->
+<article class="book-card" data-book-id="BOOK_ID">
+  <button class="wishlist-heart js-wishlist" data-book-id="BOOK_ID" aria-pressed="false" aria-label="Add to wishlist">
+    <i class="far fa-heart"></i>
+  </button>
+  <a href="book.html?id=BOOK_ID" aria-label="Book title">
+    <img class="book-thumb" src="../assets/images/featured/1.jpeg" alt="Cover of Book title" loading="lazy">
+  </a>
+  <h3><a href="book.html?id=BOOK_ID">Book title</a></h3>
+  <p class="book-author">by Author name</p>
+  <p class="price">₹250</p>
+  <a href="book.html?id=BOOK_ID" class="btn btn--sm buy-now">View Book</a>
+</article>

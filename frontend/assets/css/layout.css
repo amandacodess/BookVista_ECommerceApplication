@@ -1,0 +1,340 @@
+/* ============================================================
+   layout.css — header/navbar, footer, hero, content sections
+   ============================================================ */
+
+/* ---------- Header / Navbar ---------- */
+header.site-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: var(--white);
+  padding: 1.6rem var(--page-gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 1000;
+  box-shadow: var(--box-shadow);
+}
+
+.site-header .logo {
+  font-size: 2.8rem;
+  color: #000;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.site-header .logo:hover {
+  color: var(--brown);
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+}
+
+.navbar a {
+  font-size: 1.8rem;
+  padding: 0 1.4rem;
+  color: var(--charcoal);
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: var(--brown);
+}
+
+.site-header .icons {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+  position: relative;
+}
+
+.site-header .icons a,
+.site-header .icons button {
+  font-size: 2.2rem;
+  color: var(--charcoal);
+  background: none;
+  cursor: pointer;
+  position: relative;
+}
+
+.site-header .icons a:hover,
+.site-header .icons button:hover {
+  color: var(--brown);
+}
+
+/* cart / wishlist badge */
+.icon-badge {
+  position: absolute;
+  top: -0.8rem;
+  right: -1rem;
+  background: var(--brown);
+  color: #fff;
+  font-size: 1.1rem;
+  min-width: 1.8rem;
+  height: 1.8rem;
+  padding: 0 0.4rem;
+  border-radius: 1rem;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+}
+
+.icon-badge.show {
+  display: inline-flex;
+}
+
+/* mobile menu toggle */
+.nav-toggle {
+  display: none;
+  font-size: 2.6rem;
+  color: var(--charcoal);
+  background: none;
+  cursor: pointer;
+  padding: 0.4rem 0.8rem;
+  border-radius: 0.3rem;
+  border: 0.2rem solid rgba(0, 0, 0, 0.2);
+}
+
+/* push page content below fixed header */
+main.page,
+body.has-header > section:first-of-type {
+  padding-top: var(--header-height);
+}
+
+/* ---------- Hero (reusable) ---------- */
+.hero {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  padding: var(--header-height) var(--page-gutter) 4rem;
+  background: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url('../images/4.jpeg') no-repeat center center / cover;
+}
+
+.hero .content {
+  max-width: 60rem;
+}
+
+.hero .content h1 {
+  font-size: 4.4rem;
+  color: #fff;
+}
+
+.hero .content span {
+  display: block;
+  font-size: 3rem;
+  color: rgb(226, 193, 177);
+  padding: 1rem 0;
+}
+
+.hero .content p {
+  font-size: 1.8rem;
+  color: #fff;
+  padding: 1rem 0 2rem;
+}
+
+/* ---------- Split feature band ---------- */
+.feature-band {
+  padding: 4rem var(--page-gutter);
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.feature-band .band-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  max-width: 120rem;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+.feature-band img {
+  width: 100%;
+  max-width: 42rem;
+  border-radius: var(--radius);
+}
+
+.feature-band .band-text {
+  flex: 1 1 40rem;
+}
+
+.feature-band .band-text h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.feature-band .band-text p {
+  font-size: 1.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+  text-align: justify;
+}
+
+.feature-band--light {
+  background: var(--off-white);
+}
+
+.feature-band--light .band-text h2,
+.feature-band--light .band-text p {
+  color: var(--charcoal);
+}
+
+/* ---------- Footer ---------- */
+footer.site-footer {
+  background: var(--charcoal);
+  color: #fff;
+  padding: 3rem var(--page-gutter) 2rem;
+  margin-top: auto;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 20rem;
+}
+
+.footer-section h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.footer-section p,
+.footer-section ul li {
+  font-size: 1.5rem;
+  line-height: 1.7;
+}
+
+.footer-section ul {
+  list-style: none;
+}
+
+.footer-section ul li a:hover {
+  color: var(--accent);
+}
+
+.footer-section.contact i {
+  margin-right: 0.6rem;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-top: 2rem;
+  margin-top: 2rem;
+  border-top: 1px solid #444;
+}
+
+.footer-bottom p {
+  font-size: 1.4rem;
+}
+
+.socials a {
+  font-size: 1.9rem;
+  color: #fff;
+  margin-left: 1rem;
+}
+
+.socials a:hover {
+  color: var(--accent);
+}
+
+/* ---------- Video testimonials ---------- */
+.video-testimonials {
+  background: var(--grey-100);
+  text-align: center;
+}
+
+.testimonial-strip {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: auto;
+  scrollbar-width: none;
+  padding: 1rem 0;
+}
+
+.testimonial-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.testimonial-strip video {
+  flex: 0 0 auto;
+  width: 30rem;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* ---------- Written testimonials ---------- */
+.testimonials {
+  background: var(--off-white);
+}
+
+.testimonials-strip {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  scrollbar-width: thin;
+}
+
+.testimonial-card {
+  flex: 0 0 auto;
+  width: 36rem;
+  background: #fff;
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--box-shadow);
+  display: flex;
+  flex-direction: column;
+}
+
+.testimonial-card img {
+  width: 100%;
+  max-height: 26rem;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.testimonial-card .testimonial-author {
+  font-weight: 700;
+  color: var(--grey-600);
+  margin: 1rem 0 0.5rem;
+  font-size: 1.5rem;
+}
+
+.testimonial-card .testimonial-text {
+  font-size: 1.5rem;
+  line-height: 1.7;
+}
+
+/* ---------- About band ---------- */
+.about-band {
+  background: var(--off-white);
+}
+
+.about-band .band-inner {
+  align-items: center;
+}
+
+.about-band img {
+  border: 1rem solid #ccc;
+  border-radius: var(--radius);
+}
